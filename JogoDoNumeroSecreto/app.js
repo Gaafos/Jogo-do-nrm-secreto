@@ -1,8 +1,6 @@
-
-//let numeroSecreto = gerarNumeroAleatorio();
 let listaDeNumerosSorteados = []; 
 let numeroLimite = 10;
-let numeroSecreto = 7;
+let numeroSecreto = gerarNumeroAleatorio();
 let tentativas = 1;
 
 function exibirTextoNaTela(tag, texto) {
